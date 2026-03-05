@@ -1,5 +1,5 @@
 ## # 💫 About Me:
-Hi, my name is Kylin 👋<br><br>I specialize in Python scripting and have a strong interest in cybersecurity, focusing on understanding and securing systems.<br><br>My favorite animes are Hunter x Hunter and Dragon Ball Z
+## # Hi, my name is Kylin 👋<br><br>I specialize in Python scripting and have a strong interest in cybersecurity, focusing on understanding and securing systems.<br><br>My favorite animes are Hunter x Hunter and Dragon Ball Z
 
 
 # 💻 Tech Stack:
